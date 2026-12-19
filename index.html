@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101522"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Air Gesture Music</title></head><body>
+<main><header><small>GESTURE INSTRUMENT</small><h1>Air Gesture Music</h1></header>
+<section class="stage"><video id="camera" autoplay playsinline muted></video><canvas id="overlay"></canvas>
+<div id="placeholder"><b>Камера ещё не запущена</b><span>Нажми «Включить камеру»</span></div>
+<div id="tracking">Ожидание камеры</div></section>
+<div class="controls"><button id="start">Включить камеру</button><button id="stop" disabled>Остановить</button></div>
+<section class="panel"><div class="heading"><h2>Воздушное пианино</h2><label>Громкость <input id="volume" type="range" min="0" max="100" value="35"></label></div>
+<div class="keys">
+<button data-note="0">C<small>До</small></button><button data-note="1">D<small>Ре</small></button>
+<button data-note="2">E<small>Ми</small></button><button data-note="3">F<small>Фа</small></button>
+<button data-note="4">G<small>Соль</small></button><button data-note="5">A<small>Ля</small></button>
+<button data-note="6">B<small>Си</small></button><button data-note="7">C<small>До</small></button></div>
+<p>Покажи руку фронтальной камере. Перемещай кончик указательного пальца по нижней зоне изображения: слева направо меняются ноты. Клавиши можно нажимать пальцем для проверки звука.</p></section>
+<footer><span id="status">Готово к запуску</span><span>Обработка на устройстве</span></footer></main>
+<script type="module" src="app.js"></script></body></html>
